@@ -1,0 +1,53 @@
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">产出辑录 <span class="eyebrow-en">Outputs</span></p>
+    <h1>AI 工程实践<br>与研究发现</h1>
+    <p class="lead">这里定期发布我关于 AI 的产出：技术博客（工程实践、研究发现）、Demo 和<span class="nowrap">代码仓库</span>。</p>
+    <div class="hero-meta">
+      <a class="btn" href="{{ github }}" target="_blank" rel="noopener me">{{ github_icon }}GitHub @{{ site_title }} <span class="ext" aria-hidden="true">↗</span></a>
+      <span class="counts">{{ counts }}</span>
+    </div>
+  </div>
+</section>
+
+<figure class="hero-visual" id="hero-visual">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="visual-caption" aria-hidden="true"><span>Fig.</span> nodes · edges · layers</div>
+  <button class="visual-toggle" id="visual-toggle" type="button" aria-pressed="false" aria-label="暂停动画" title="暂停动画">
+    <svg class="ico-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="3.5" y="3" width="3" height="10" rx="1" fill="currentColor"/><rect x="9.5" y="3" width="3" height="10" rx="1" fill="currentColor"/></svg>
+    <svg class="ico-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5 3.2v9.6L12.5 8z" fill="currentColor"/></svg>
+  </button>
+</figure>
+
+<section class="section" id="latest">
+  <div class="section-head">
+    <h2><span class="sec-no">01</span> 最新产出</h2>
+  </div>
+  {{ latest_note }}
+  {{ latest }}
+</section>
+
+<section class="section" id="blog">
+  <div class="section-head">
+    <h2><span class="sec-no">02</span> 技术博客</h2>
+    <a class="more" href="blog/">全部文章 →</a>
+  </div>
+  {{ blog_note }}
+  {{ blog }}
+</section>
+
+<section class="section" id="demos">
+  <div class="section-head">
+    <h2><span class="sec-no">03</span> Demo</h2>
+    <a class="more" href="demos/">全部 Demo →</a>
+  </div>
+  {{ demos }}
+</section>
+
+<section class="section" id="repos">
+  <div class="section-head">
+    <h2><span class="sec-no">04</span> 代码仓库</h2>
+    <a class="more" href="repos/">全部仓库 →</a>
+  </div>
+  {{ repos }}
+</section>

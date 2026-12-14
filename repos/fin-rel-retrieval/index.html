@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fin-rel-retrieval · Yorossi</title>
+<meta name="description" content="先建网再取数：财务关系网络构建、游走查询、新期入库、版本审计。DSH 插件 / Claude Code / Codex / Cursor 技能包">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#faf9f6">
+<link rel="canonical" href="https://yorossi.github.io/repos/fin-rel-retrieval/">
+<link rel="icon" href="../../static/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Yorossi · 技术博客" href="../../feed.xml">
+<link rel="stylesheet" href="../../static/css/pygments.css">
+<link rel="stylesheet" href="../../static/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../" aria-label="Yorossi 首页">
+      <svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <path d="M5 6.5 12 12l7-6M5 6.5 7 18l5-6m0 0 5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <circle cx="5" cy="6.5" r="2.1"/><circle cx="19" cy="6" r="1.8"/><circle cx="12" cy="12" r="2.7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/>
+      </svg>
+      <span class="brand-name">Yorossi</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../../">首页</a><a href="../../blog/">技术博客</a><a href="../../demos/">Demo</a><a href="../../repos/" aria-current="page">代码仓库</a>
+    </nav>
+    <a class="nav-gh" href="https://github.com/Yorossi" target="_blank" rel="noopener me"><svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.6 7.6 0 0 1 8 3.87c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span class="gh-text">GitHub</span><span class="ext" aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main" class="container">
+
+<div class="article-layout has-toc">
+  <article class="article">
+    <header class="article-head">
+  <p class="eyebrow"><a href="../../repos/">代码仓库</a></p>
+  <h1 class="mono-title">fin-rel-retrieval </h1>
+  <p class="lead">先建网再取数：财务关系网络构建、游走查询、新期入库、版本审计。DSH 插件 / Claude Code / Codex / Cursor 技能包</p>
+  <dl class="facts"><div><dt>语言</dt><dd><span class="lang"><i class="dot" data-lang="javascript"></i>JavaScript</span></dd></div><div><dt>许可</dt><dd>MIT</dd></div><div><dt>创建</dt><dd><time datetime="2026-12-04">2026-12-04</time></dd></div><div><dt>支持平台</dt><dd><span class="chip">DSH</span> <span class="chip">Claude Code</span> <span class="chip">Codex</span> <span class="chip">Cursor</span></dd></div><div><dt>npm</dt><dd><a href="https://www.npmjs.com/package/fin-rel-retrieval" target="_blank" rel="noopener">fin-rel-retrieval <span class="ext" aria-hidden="true">↗</span></a></dd></div></dl>
+  <div class="actions"><a class="btn btn-primary" href="https://github.com/Yorossi/fin-rel-retrieval" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.6 7.6 0 0 1 8 3.87c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>在 GitHub 查看 <span class="ext" aria-hidden="true">↗</span></a></div>
+  <span class="tags"><span class="tag">#技能包</span><span class="tag">#财务关系检索</span><span class="tag">#Agent</span></span>
+</header>
+    <div class="prose"><p>财务关系检索：<strong>先建关系网，再取数</strong>。给一家公司构建一张带状态的关系网络，每条边有来源、口径与校验方式；检索沿验证过的边走，遇到缺口停下来开数据请求单，而不是编一个答案。</p>
+<p>同一个包支持 DeepSeek Harness（DSH）插件、Claude Code / OpenAI Codex / Cursor 技能包三种用法。</p>
+<h2 id="思路">思路</h2>
+<p>传统的财务分析流程是“查数—念数—编归因”。这个包把顺序反过来：</p>
+<ol>
+<li><strong>建网</strong>：把三表、业务数据、行业与事件信息组织成一张关系网络，边上写明计算式或勾稽式、成立前提、断裂条件、数据来源、校验方式。</li>
+<li><strong>游走</strong>：问题落在哪个节点，就从那里出发，沿边跨层走，每一步都要能说出新增的裁决力；走不通就停，把缺什么数据说清楚。</li>
+</ol>
+<p>它交付的是一份可追溯的检索结果：每个结论都能指认它验证的是哪条边，每条边都能回到底稿。</p>
+<h2 id="四个技能">四个技能</h2>
+<table>
+<thead>
+<tr>
+<th>技能</th>
+<th>触发场景</th>
+<th>职责</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>build-network</code></td>
+<td>提供年报、季报、业务数据，或要求分析某公司</td>
+<td>建网第一道工序：八属性边、模式库逐条裁定、缺口分级预开单、种子文件与种子库索引</td>
+</tr>
+<tr>
+<td><code>query-walk</code></td>
+<td>针对某公司提问，且网络已存在</td>
+<td>装载协议、双重审计、游走规则、五槽位交付、桥规则、游走留痕</td>
+</tr>
+<tr>
+<td><code>ingest-period</code></td>
+<td>提供新一期财报，或要求更新数据</td>
+<td>数据分级入库、口径准入、边状态流转、库级缺口核销、休眠转换</td>
+</tr>
+<tr>
+<td><code>diff-audit</code></td>
+<td>询问网络变化、预判是否应验</td>
+<td>状态迁移表、预判核销、边交互审计、修正留痕、库级缺口对账</td>
+</tr>
+</tbody>
+</table>
+<p>建网未完成前不进入分析，这是包内不可协商的门禁；建网完成后自动接棒到查询。</p>
+<h2 id="核心规则节选">核心规则（节选）</h2>
+<ul>
+<li><strong>网先于数</strong>：任何取数、分析、报告，都必须能指认它对应网络里的哪条边。</li>
+<li><strong>断边即停</strong>：遇到 broken 边或数据缺口，停下汇报并转数据请求单，禁止用推理搭桥跨过缺口。</li>
+<li><strong>每步必换层</strong>：只有跨层（财务 → 业务 → 事件 → 资本）才产生新信息。</li>
+<li><strong>三边约束</strong>：一个结论被三条相互独立的边共同约束时才落地，不足三条保持开放。</li>
+<li><strong>口径先于结论</strong>：任何比率、跨年比较进入论证前先过口径校验。</li>
+</ul>
+<h2 id="边界">边界</h2>
+<ul>
+<li>不构成审计意见或投资建议。</li>
+<li>不保证正确，只保证可追溯；结论标注置信层级：事实 / 已由边闭合 / 尚待数据裁决。</li>
+<li>不补齐不存在的数据。</li>
+</ul>
+<h2 id="安装">安装</h2>
+<p>Claude Code / OpenAI Codex / Cursor：</p>
+<div class="highlight" data-lang="bash"><div class="highlight"><pre><span></span>npx<span class="w"> </span>fin-rel-retrieval<span class="w">                 </span><span class="c1"># 自动探测已安装的平台</span>
+npx<span class="w"> </span>fin-rel-retrieval<span class="w"> </span>--target<span class="w"> </span>claude<span class="w"> </span><span class="c1"># 只装 Claude Code</span>
+npx<span class="w"> </span>fin-rel-retrieval<span class="w"> </span>--list<span class="w">          </span><span class="c1"># 只查看会写到哪，不落盘</span>
+</pre></div>
+</div>
+
+<p>DeepSeek Harness：侧栏 <strong>插件</strong> → <strong>添加插件</strong> → 填 <code>fin-rel-retrieval</code> → 安装。</p>
+<p>更多内容见仓库的 <a href="https://github.com/Yorossi/fin-rel-retrieval#readme">README</a>、<a href="https://github.com/Yorossi/fin-rel-retrieval/blob/main/docs/使用说明.md">使用说明</a>。许可：MIT。</p></div>
+    <p class="back"><a href="../../repos/">← 返回代码仓库</a></p>
+  </article>
+  <nav class="toc" aria-label="本文目录"><p class="toc-title">目录 <span>Contents</span></p><ol><li class="toc-l2"><a href="#思路">思路</a></li><li class="toc-l2"><a href="#四个技能">四个技能</a></li><li class="toc-l2"><a href="#核心规则节选">核心规则（节选）</a></li><li class="toc-l2"><a href="#边界">边界</a></li><li class="toc-l2"><a href="#安装">安装</a></li></ol></nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-left"><span class="footer-brand">Yorossi</span><span class="sep">·</span>AI 工程实践与研究发现</p>
+    <p class="footer-orn" aria-hidden="true"><svg viewBox="0 0 60 10" width="60" height="10"><path d="M0 5h20M40 5h20" stroke="currentColor" stroke-width="1"/><circle cx="25" cy="5" r="2"/><circle cx="31" cy="2.5" r="1.6"/><circle cx="31" cy="7.5" r="1.6"/><circle cx="36" cy="5" r="2"/></svg></p>
+    <p class="footer-right"><a href="https://github.com/Yorossi" target="_blank" rel="noopener me">GitHub ↗</a><span class="sep">·</span><a href="../../feed.xml">RSS</a></p>
+  </div>
+</footer>
+<script src="../../static/js/site.js" defer></script>
+</body>
+</html>

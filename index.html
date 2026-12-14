@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yorossi</title>
+<meta name="description" content="Yorossi 的个人产出站点：发布关于 AI 的工程实践、研究发现、Demo 与代码仓库。">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#faf9f6">
+<link rel="canonical" href="https://yorossi.github.io/">
+<link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Yorossi · 技术博客" href="feed.xml">
+<link rel="stylesheet" href="static/css/pygments.css">
+<link rel="stylesheet" href="static/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="" aria-label="Yorossi 首页">
+      <svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <path d="M5 6.5 12 12l7-6M5 6.5 7 18l5-6m0 0 5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <circle cx="5" cy="6.5" r="2.1"/><circle cx="19" cy="6" r="1.8"/><circle cx="12" cy="12" r="2.7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/>
+      </svg>
+      <span class="brand-name">Yorossi</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="" aria-current="page">首页</a><a href="blog/">技术博客</a><a href="demos/">Demo</a><a href="repos/">代码仓库</a>
+    </nav>
+    <a class="nav-gh" href="https://github.com/Yorossi" target="_blank" rel="noopener me"><svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.6 7.6 0 0 1 8 3.87c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span class="gh-text">GitHub</span><span class="ext" aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main" class="container">
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">产出辑录 <span class="eyebrow-en">Outputs</span></p>
+    <h1>AI 工程实践<br>与研究发现</h1>
+    <p class="lead">这里定期发布我关于 AI 的产出：技术博客（工程实践、研究发现）、Demo 和<span class="nowrap">代码仓库</span>。</p>
+    <div class="hero-meta">
+      <a class="btn" href="https://github.com/Yorossi" target="_blank" rel="noopener me"><svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.6 7.6 0 0 1 8 3.87c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub @Yorossi <span class="ext" aria-hidden="true">↗</span></a>
+      <span class="counts"><span><b>1</b> 篇博客</span><span class="sep">·</span><span><b>0</b> 个 Demo</span><span class="sep">·</span><span><b>1</b> 个仓库</span></span>
+    </div>
+  </div>
+</section>
+
+<figure class="hero-visual" id="hero-visual">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="visual-caption" aria-hidden="true"><span>Fig.</span> nodes · edges · layers</div>
+  <button class="visual-toggle" id="visual-toggle" type="button" aria-pressed="false" aria-label="暂停动画" title="暂停动画">
+    <svg class="ico-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="3.5" y="3" width="3" height="10" rx="1" fill="currentColor"/><rect x="9.5" y="3" width="3" height="10" rx="1" fill="currentColor"/></svg>
+    <svg class="ico-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5 3.2v9.6L12.5 8z" fill="currentColor"/></svg>
+  </button>
+</figure>
+
+<section class="section" id="latest">
+  <div class="section-head">
+    <h2><span class="sec-no">01</span> 最新产出</h2>
+  </div>
+  
+  <ol class="list"><li class="item">
+  <div class="item-side"><time datetime="2026-12-14">2026-12-14</time></div>
+  <div class="item-main">
+  <div class="item-meta"><span class="cat">研究发现</span><span class="sep">·</span><span class="badge badge-kind badge-post">技术博客</span></div>
+  <h3 class="item-title"><a href="blog/from-static-knowledge-to-dynamic-mechanism/">从静态知识到动态工作机制：领域关系如何参与 Agent 的信息处理？</a></h3>
+  <p class="item-summary">以 fin-rel-retrieval 为例，探索领域知识如何进入 Agent 的理解、检索、组织与后续计算。</p>
+  <span class="tags"><span class="tag">#fin-rel-retrieval</span><span class="tag">#关系检索</span><span class="tag">#Agent</span><span class="tag">#领域知识</span></span>
+  </div>
+</li><li class="item">
+  <div class="item-side"><time datetime="2026-12-04">2026-12-04</time></div>
+  <div class="item-main">
+  <div class="item-meta"><span class="lang"><i class="dot" data-lang="javascript"></i>JavaScript</span><span class="sep">·</span><span class="badge badge-kind badge-repo">代码仓库</span></div>
+  <h3 class="item-title"><a href="repos/fin-rel-retrieval/">fin-rel-retrieval</a></h3>
+  <p class="item-summary">先建网再取数：财务关系网络构建、游走查询、新期入库、版本审计。DSH 插件 / Claude Code / Codex / Cursor 技能包</p>
+  <span class="tags"><span class="tag">#技能包</span><span class="tag">#财务关系检索</span><span class="tag">#Agent</span></span>
+  </div>
+</li></ol>
+</section>
+
+<section class="section" id="blog">
+  <div class="section-head">
+    <h2><span class="sec-no">02</span> 技术博客</h2>
+    <a class="more" href="blog/">全部文章 →</a>
+  </div>
+  
+  <ol class="list"><li class="item">
+  <div class="item-side"><time datetime="2026-12-14">2026-12-14</time></div>
+  <div class="item-main">
+  <div class="item-meta"><span class="cat">研究发现</span><span class="sep">·</span><span class="badge badge-kind badge-post">技术博客</span></div>
+  <h3 class="item-title"><a href="blog/from-static-knowledge-to-dynamic-mechanism/">从静态知识到动态工作机制：领域关系如何参与 Agent 的信息处理？</a></h3>
+  <p class="item-summary">以 fin-rel-retrieval 为例，探索领域知识如何进入 Agent 的理解、检索、组织与后续计算。</p>
+  <span class="tags"><span class="tag">#fin-rel-retrieval</span><span class="tag">#关系检索</span><span class="tag">#Agent</span><span class="tag">#领域知识</span></span>
+  </div>
+</li></ol>
+</section>
+
+<section class="section" id="demos">
+  <div class="section-head">
+    <h2><span class="sec-no">03</span> Demo</h2>
+    <a class="more" href="demos/">全部 Demo →</a>
+  </div>
+  <div class="empty"><p class="empty-text"><span class="empty-mark" aria-hidden="true">§</span> Demo 即将上线。</p><p class="empty-hint">这里会展示可以在线体验或运行的 AI 相关 Demo。</p></div>
+</section>
+
+<section class="section" id="repos">
+  <div class="section-head">
+    <h2><span class="sec-no">04</span> 代码仓库</h2>
+    <a class="more" href="repos/">全部仓库 →</a>
+  </div>
+  <div class="grid grid-2"><article class="card repo-card">
+  <div class="card-head"><span class="card-icon" aria-hidden="true">▤</span><h3 class="card-title"><a href="repos/fin-rel-retrieval/">fin-rel-retrieval</a></h3></div>
+  <p class="card-desc">先建网再取数：财务关系网络构建、游走查询、新期入库、版本审计。DSH 插件 / Claude Code / Codex / Cursor 技能包</p>
+  <div class="card-foot"><span class="lang"><i class="dot" data-lang="javascript"></i>JavaScript</span><span>MIT</span><span class="chip">DSH</span><span class="chip">Claude Code</span><span class="chip">Codex</span><span class="chip">Cursor</span></div>
+  <div class="card-links"><a class="card-link" href="repos/fin-rel-retrieval/">查看介绍 →</a><a class="card-link" href="https://github.com/Yorossi/fin-rel-retrieval" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.6 7.6 0 0 1 8 3.87c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub <span class="ext" aria-hidden="true">↗</span></a></div>
+</article></div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-left"><span class="footer-brand">Yorossi</span><span class="sep">·</span>AI 工程实践与研究发现</p>
+    <p class="footer-orn" aria-hidden="true"><svg viewBox="0 0 60 10" width="60" height="10"><path d="M0 5h20M40 5h20" stroke="currentColor" stroke-width="1"/><circle cx="25" cy="5" r="2"/><circle cx="31" cy="2.5" r="1.6"/><circle cx="31" cy="7.5" r="1.6"/><circle cx="36" cy="5" r="2"/></svg></p>
+    <p class="footer-right"><a href="https://github.com/Yorossi" target="_blank" rel="noopener me">GitHub ↗</a><span class="sep">·</span><a href="feed.xml">RSS</a></p>
+  </div>
+</footer>
+<script src="static/js/site.js" defer></script>
+</body>
+</html>

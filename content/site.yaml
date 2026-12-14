@@ -1,0 +1,9 @@
+# 站点基本信息。修改这里即可更新全站的名称、简介和链接。
+title: Yorossi
+tagline: AI 工程实践与研究发现
+description: Yorossi 的个人产出站点：发布关于 AI 的工程实践、研究发现、Demo 与代码仓库。
+github: https://github.com/Yorossi
+# 将来正式发布时填写站点地址（例如 https://example.com），用于生成 RSS 的绝对链接。留空则 RSS 使用相对链接。
+url: "https://yorossi.github.io"
+# 首页“最新产出”显示的条数
+latest_count: 6
